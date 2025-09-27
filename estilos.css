@@ -1,0 +1,129 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f9ff;
+  /* fondo suave */
+  color: #333333;
+}
+
+/* HEADER */
+header {
+  padding: 20px 50px;
+  overflow: hidden;
+  /* limpiar floats */
+}
+
+.logo {
+  float: left;
+  display: inline-block;
+}
+
+.logo img {
+  width: 30px;
+  vertical-align: middle;
+}
+
+.logo span {
+  font-weight: bold;
+  font-size: 18px;
+  margin-left: 8px;
+  vertical-align: middle;
+  color: #333333;
+}
+
+nav {
+  float: right;
+}
+
+nav ul {
+  list-style: none;
+}
+
+nav li {
+  display: inline-block;
+  margin-left: 20px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #333333;
+  font-size: 15px;
+}
+
+nav a:hover {
+  color: #0073e6;
+}
+
+/* Botón del nav */
+.btn-nav {
+  background-color: #4daafc;
+  padding: 8px 15px;
+  border-radius: 6px;
+  color: #fff;
+  font-weight: bold;
+}
+
+/*  HERO  */
+.hero {
+  padding: 60px 50px;
+}
+
+.texto {
+  display: inline-block;
+  width: 50%;
+  vertical-align: middle;
+}
+
+.texto h1 {
+  font-size: 36px;
+  color: #222222;
+  margin-bottom: 20px;
+}
+
+.texto p {
+  font-size: 16px;
+  color: #666666;
+  line-height: 1.5;
+  margin-bottom: 25px;
+}
+
+.btn-principal {
+  display: inline-block;
+  background-color: #4daafc;
+  color: #fff;
+  padding: 12px 25px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.btn-principal:hover {
+  background-color: #0073e6;
+}
+
+/* Imagen + figuras */
+.imagen {
+  display: inline-block;
+  width: 45%;
+  text-align: right;
+  vertical-align: middle;
+  position: relative;
+}
+
+.imagen img {
+  max-width: 100%;
+}
+
+.shape {
+  position: absolute;
+  top: 40px;
+  right: 0;
+  z-index: -1;
+  /* detrás de la persona */
+  width: 80%;
+}
